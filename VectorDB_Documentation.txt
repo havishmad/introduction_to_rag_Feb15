@@ -1,0 +1,3 @@
+"Our credit policy states that unsecured loans above 10 lakhs require senior approval.",
+    "The early warning system flags customers if EMI bounce occurs more than twice.",
+    "Export finance clients are eligible for interest subvention under government schemes."
